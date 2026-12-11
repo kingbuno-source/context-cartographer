@@ -1,0 +1,1 @@
+All refunds require an admin session. Tokens expire after 15 minutes. Refunds are idempotent.
