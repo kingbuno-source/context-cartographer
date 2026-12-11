@@ -1,0 +1,1 @@
+{"bin":{"context-cartographer":"src/cli.mjs"},"description":"Whole-repo autopsy in one SubQ Savant request — no chunking, no RAG.","license":"MIT","name":"context-cartographer","scripts":{"test":"node --test"},"type":"module","version":"1.0.0"}
